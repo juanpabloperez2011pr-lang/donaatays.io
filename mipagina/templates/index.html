@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Corregido: faltaba cerrar la etiqueta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/styles.css">  
+    <script src="../static/app.js" defer></script> <!-- Agregamos 'defer' para que cargue bien el JS -->
+    <title>Donaciones para Tayir</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div>TAY T QUEREMOS</div>
+        <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="#donar">Donar</a></li> <!-- Cambiado a # para que haga scroll suave -->
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="burger">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+    </nav>
+
+    <header id="inicio" class="hero-section">
+        <h1>Bienvenidos a nuestra plataforma de donaciones</h1>
+        <p>Apoya a tay tay y haz una diferencia en la comunidad</p>
+    </header>
+
+    <main>
+        <section id="donar" class="cards-container">
+            <h2>Se aceptan donaciones de:</h2>
+            <div class="card">
+                <h3>Comida</h3>
+                <p>Alimentos no perecederos, comida casera, etc.</p>
+            </div>
+            <div class="card">
+                <h3>Ropa</h3>
+                <p>Ropa en buen estado para que no le de violin.</p>
+            </div>
+            <div class="card">
+                <h3>Juguetes</h3>
+                <p>Juguetes en buen estado para niños de todas las edades.</p>
+            </div>
+            <div class="card">
+                <h3>Artículos de aseo personal</h3>
+                <p>Artículos de aseo personal para que conquiste a Brangelys y Camejo.</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2>Contacto</h2>
+            <p>¿Tienes preguntas? ¡Contáctanos!</p>
+            
+            <!-- IMPORTANTE: Agregué id="donation-form" para que el JS lo encuentre -->
+            <form id="donation-form" action="/send_email" method="post">
+                <input type="text" name="name" placeholder="Tu nombre" required>
+                <input type="email" name="email" placeholder="Tu correo electrónico" required>
+                <textarea name="message" placeholder="Tu mensaje" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
